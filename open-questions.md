@@ -11,3 +11,6 @@ Format: ID · question · owner · status. When closed, record the answer and li
 | Q-005 | Which legal entity (Seedbox Solution vs Trace Engineering) should own Bluetooth listings, and who is authorized to accept the SIG license agreements? | Chad / legal | Open |
 | Q-006 | Did any Gen2 units ship to customers with older firmware that enabled connectable mode / DIS, and is Gen2 already in the field unqualified? | Chad / Tyson | Open |
 | Q-007 | Adopter vs Associate (small) membership — depends on Q-004 Design count. | Chad | Open |
+| Q-008 | QPTag Gen3: will A3 (Taoglas PCS.26.A, 54.6 × 13 × 3 mm FR4, est. ~3–4 g on ~58 mm² of pads) stay on during the inverted second reflow, or must it be bonded / soldered after? Need real weight from Taoglas and assembler's call. See docs/02 §8. | Chad / assembler | Open |
+| Q-009 | Fanstel BM15C spec §7 says "No opposite side re-flow is allowed due to module weight." Confirm with Fanstel that this means the module must not be reflowed while inverted (so U15's side goes last), and whether adhesive is acceptable. See docs/02 §8. | Chad | Open |
+| Q-010 | BM15C reflow peak temperature / time at peak — only shown in the §7 profile figure. Read it off the figure (BM20C spec: 260 °C, 30 s). See docs/02 §8. | Chad | Open |

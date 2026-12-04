@@ -12,6 +12,7 @@ Durable notes, research findings, and decisions for Seedbox / Trace Engineering 
 | # | Doc | Covers | Status |
 |---|---|---|---|
 | 01 | [Bluetooth SIG Qualification](docs/01-bluetooth-sig-qualification.md) | SIG membership, fees, enforcement, Nordic QDIDs/DNs, Gen2/Gen3 qualification scope, PTS setup | Active |
+| 02 | [QPTag Gen3 Rev 1 release review](docs/02-qptag-gen3-rev1-release-review.md) | Variants (V1/V2/Prototype), R89 LTE feed change, board/RF/variant consistency checks, BM15C pin check, open items | Active |
 
 ## Conventions
 
