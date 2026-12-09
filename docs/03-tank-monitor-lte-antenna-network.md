@@ -20,15 +20,7 @@ nRF9151 ANT (pin 35) → 50 Ω trace → **R80** (series, 0 Ω) → 50 Ω → no
 
 As fitted, the network is a series-C / shunt-L L-section. With C52 and R80 available, there are four tuning positions in total: series, shunt, series, shunt. This is the same chain used on QPTag Gen3 Rev 1 with R89 (docs/02 §2).
 
-## 3. J1 removed
-
-An earlier draft had a Murata MM8130-2600RA2 switch connector (J1) with R80's footprint nested inside it. J1 was removed (D-005):
-
-- An SWF switch connector is meant to have IN on the RF-circuit side, and the mated probe looks into the transceiver. As drawn, it would have been a conducted port into the modem, not a way to tune the antenna. *(Inferred from Murata's intended use. The Murata catalog does not state the IN/OUT orientation in text; see Sources.)*
-- Conducted testing is not needed for certification (D-006), so a permanent conducted port has no use in production.
-- Tuning is done with a pigtail at the R80 pads (§4), with the measurement reference at the same point where R80 sits on production boards.
-
-## 4. Tuning procedure (pigtail at R80)
+## 3. Tuning procedure (pigtail at R80)
 
 1. Leave R80 unfitted. Solder the pigtail center conductor to the **antenna-side** R80 pad (toward C52/C51/L6/A1). Solder the shield to the exposed ground next to R80 (§5). The modem-side pad stays open.
 2. Calibrate the VNA at the end of the pigtail (SOL), or calibrate at the cable connector and add port extension for the pigtail length.
@@ -62,7 +54,7 @@ An earlier draft had a Murata MM8130-2600RA2 switch connector (J1) with R80's fo
 
 ## Sources
 
-- Tank Monitor schematic, LTE Matching Network sheet (screenshots, 9 Dec 2026): J1 version and R80-only version.
+- Tank Monitor schematic, LTE Matching Network sheet (screenshot, 9 Dec 2026): R80-only version.
 - Murata Microwave Coaxial Connectors catalog (Cat. O30E), switch connectors overview (p. 4) and SWF / MM8130-2600 (p. 8) — https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/13/Microwave_Coaxial_Conn_Cat030E.pdf
 - Taoglas PCS.26.A datasheet — https://www.taoglas.com/datasheets/PCS.26.A.pdf
 - Certification path: Chad's experience with the previous nRF9151 product (OTA + RSE only).

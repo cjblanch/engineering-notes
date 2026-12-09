@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "decisions.md",
+                "file": "docs/03-tank-monitor-lte-antenna-network.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "decisions"
+              "title": "03-tank-monitor-lte-antenna-network"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "decisions.md",
+                "file": "docs/03-tank-monitor-lte-antenna-network.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "decisions.md",
+                "file": "docs/03-tank-monitor-lte-antenna-network.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "decisions.md",
+                "file": "docs/03-tank-monitor-lte-antenna-network.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,8 +189,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2e4d351f407d1dc7",
+  "active": "59d280f05097309c",
   "lastOpenFiles": [
+    "decisions.md",
     "docs/03-tank-monitor-lte-antenna-network.md",
     "docs/02-qptag-gen3-rev1-release-review.md",
     "Grain Bin Main Board update list.md",
