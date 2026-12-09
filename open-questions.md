@@ -16,3 +16,10 @@ Format: ID · question · owner · status. When closed, record the answer and li
 | Q-010 | BM15C reflow peak temperature / time at peak — only shown in the §7 profile figure. Read it off the figure (BM20C spec: 260 °C, 30 s). See docs/02 §8. | Chad | Open |
 | Q-011 | Tank Monitor: final LTE match values (R80 / C52 / C51 / L6) after pigtail tuning in the enclosure with 4 cells and radar hardware installed. See docs/03 §4. | Chad | Open |
 | Q-012 | Tank Monitor: does PCS.26.A peak gain per band (on the longer v2 board, after retuning) stay within the nRF9151 grant's antenna-gain limits? Check against chamber data. See docs/03 §6. | Chad | Open |
+| Q-013 | Which host PLMN and band do our 1NCE devices use at Goodhope (`AT+COPS?`, `AT%XMONITOR`)? Drives provider-specific booster config. See docs/04 §7. | Chad | Open |
+| Q-014 | Will 1NCE register provider-specific consumer boosters with its US host network(s) and obtain consent? Which host(s)? Can they get blanket consent for industrial boosters or steer SIMs to a specific host? See docs/04 §2, §7. | Chad | Open |
+| Q-015 | Keep, retune, or remove the Fusion5s (wideband consumer, personal-use only) at Goodhope pending a compliant replacement? See docs/04 §1. | Chad | Open |
+| Q-016 | Real installed quotes for Cel-Fi GO G41 and G43 (antennas, cable, install); $7k–$10k per G43 site is an estimate. See docs/04 §5. | Chad | Open |
+| Q-017 | Confirm the Cel-Fi QUATRA 4000c equipment class on fccid.io (provider-specific consumer vs other). See docs/04 §5. | Chad | Open |
+| Q-018 | Have an RF regulatory consultant confirm: wideband personal-use restriction still in force; provider-specific booster via MVNO (1NCE) registration is acceptable for customer-site deployments. See docs/04 §3. | Chad | Open |
+| Q-019 | For cellular industrial boosters (e.g. Force8), is FCC Class B registration required, or only carrier consent under §20.21(c)? See docs/04 §3. | Chad / integrator | Open |
