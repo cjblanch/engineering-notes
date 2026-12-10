@@ -46,7 +46,14 @@ Source: https://www.bluetooth.com/fee-schedule/
 - **Formation document:** the state-filed document that created the entity (Articles of Organization for an LLC). Not the operating agreement, EIN letter, or business license.
 - **Legal Company Name:** must match the formation document exactly, including the entity suffix (e.g. "LLC").
 - **Jurisdiction of Formation:** United States. **Local jurisdiction:** the state printed on the Articles of Organization (not necessarily where the company operates).
-- Open: confirm which entity (Seedbox vs Trace) should own Bluetooth listings, and that the applicant is authorized to accept license agreements for the company.
+- **Status (2026-12-10): membership active.** Adopter, member number 56922. Chad is the Primary Contact.
+- **Member entity: P2 Services, LLC** (legal name on the Articles of Organization). **Seedbox Solution is a registered DBA of P2 Services, LLC** (confirmed with finance, 2026-12-10). One entity, so P2 Services, LLC holds the Bluetooth license and owns the listings.
+- SIG company profile fields:
+  - **Legal name:** must stay "P2 Services, LLC" (matches the formation document). Do not change it.
+  - **Business name:** display name, currently "P2 Services LLC". Only SIG support can change it.
+  - **Doing business as:** editable by us; set to "Seedbox Solution".
+  - Which field appears on public Qualified Product listings is unconfirmed (Q-020).
+- Atlassian Access on the SIG profile = login to the SIG's Confluence/Jira (working groups, draft specs, errata). Not needed for qualification.
 
 ## 5. How a qualification is built
 

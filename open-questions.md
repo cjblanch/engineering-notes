@@ -8,7 +8,7 @@ Format: ID · question · owner · status. When closed, record the answer and li
 | Q-002 | Exact SDC version pulled in by `nrf-sdc` for Gen3, and does Nordic have a qualified controller DN for nRF54LM20A at that version? | Tyson | Open |
 | Q-003 | Does a draft Gen3 project with only the GAP Broadcaster role pass the Workspace consistency check without pulling in L2CAP/ATT/GATT/SMP? | Chad | Open |
 | Q-004 | How many Designs will the SIG count across Gen2, Gen3, Grain Bin, Tank Monitor? (Email SIG support with SoC + stack versions.) | Chad | Open |
-| Q-005 | Which legal entity (Seedbox Solution vs Trace Engineering) should own Bluetooth listings, and who is authorized to accept the SIG license agreements? | Chad / legal | Open |
+| Q-005 | Which legal entity (Seedbox Solution vs Trace Engineering) should own Bluetooth listings, and who is authorized to accept the SIG license agreements? | Chad / legal | **Closed 2026-12-10:** P2 Services, LLC (Seedbox Solution is its DBA) is the SIG member and owns the listings; Chad is Primary Contact. See docs/01 §4, D-007. |
 | Q-006 | Did any Gen2 units ship to customers with older firmware that enabled connectable mode / DIS, and is Gen2 already in the field unqualified? | Chad / Tyson | Open |
 | Q-007 | Adopter vs Associate (small) membership — depends on Q-004 Design count. | Chad | Open |
 | Q-008 | QPTag Gen3: will A3 (Taoglas PCS.26.A, 54.6 × 13 × 3 mm FR4, est. ~3–4 g on ~58 mm² of pads) stay on during the inverted second reflow, or must it be bonded / soldered after? Need real weight from Taoglas and assembler's call. See docs/02 §8. | Chad / assembler | Open |
@@ -23,3 +23,4 @@ Format: ID · question · owner · status. When closed, record the answer and li
 | Q-017 | Confirm the Cel-Fi QUATRA 4000c equipment class on fccid.io (provider-specific consumer vs other). See docs/04 §5. | Chad | Open |
 | Q-018 | Have an RF regulatory consultant confirm: wideband personal-use restriction still in force; provider-specific booster via MVNO (1NCE) registration is acceptable for customer-site deployments. See docs/04 §3. | Chad | Open |
 | Q-019 | For cellular industrial boosters (e.g. Force8), is FCC Class B registration required, or only carrier consent under §20.21(c)? See docs/04 §3. | Chad / integrator | Open |
+| Q-020 | Which SIG company field (Business name, Legal name, or DBA) appears on public Qualified Product listings? If Business name, request a change to "Seedbox Solution" via SIG support (legal name stays P2 Services, LLC). See docs/01 §4. | Chad | Open |
