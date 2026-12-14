@@ -54,12 +54,27 @@ First build with the radios on a BM15C. Checked the Fanstel BM15C pad map agains
 
 ## 8. Still open
 
-- uC_swdio 0.14 mm from a J2 Tag-Connect NPTH (fabs usually want ≥ 0.25 mm).
+- ~~uC_swdio 0.14 mm from a J2 Tag-Connect NPTH~~ — fab jogged the trace to 0.20 mm (§9).
 - No overall board thickness tolerance on the fab drawing (stackup total 1.51 mm).
 - New bottom-edge notch (2.54 mm wide, round-ended, 2.78 mm deep) is not dimensioned on the fab drawing.
 - A3 (PCS.26.A) retention during the inverted second reflow — see Q-008.
 - Meaning of Fanstel's "no opposite side re-flow" — see Q-009.
 - BM15C reflow peak temperature — see Q-010.
+
+## 9. Fab CAM working files (ULTI, "1000-233 REV1.2", reviewed 14 Dec 2026)
+
+Fab's working Gerbers (gtl, l2, l3, gbl, gts, gbs, gtp, gbp, gto, gbo, gko, drl) compared layer by layer, by rasterising at 25 µm, against the 4 Dec R89 ODB++ (and the 2 Dec Altium Gerbers for unchanged areas).
+
+- **Data version:** all 780 holes of each board match the 4 Dec R89 design (763 plated + 17 NPTH, every hit within 0.005 mm). The panel is *not* the 2 Dec "FAB 1.2" package, despite the "REV1.2" name.
+- **Panel:** 3-up, 201.2 × 121.4 mm, boards upright at 61.97 mm pitch (2.54 mm routed gaps). V-score along the board top and bottom edges, tabs at the chamfered corners, top/bottom rails with copper thieving, 4 × 3.3 mm tooling holes, 3 fiducials. No parts within 4 mm of the V-scored edges. Bottom-edge notch is routed correctly.
+- **Copper:** +1 mil etch compensation on all layers (6→7, 7→8, 10.4→11.4 mil etc.). No added or missing copper on the boards apart from:
+  - copper pulled back 0.2 mm from the bottom (V-score) edge on all four layers (edge clearance ~0.45 mm, was 0.255 mm);
+  - copper held ≥ 0.20 mm from every NPTH on all layers: the copper rings on the J2/J4 Tag-Connect leg holes and the 1.55 mm pads on the three 2.49 mm NPTHs are removed, and **uC_swdio on the bottom was jogged ~0.2 mm between the J2 holes** (closes the 0.14 mm clearance item in §8);
+  - two isolated (non-functional) VDD via pads removed on L2 at (4.49, −6.07) and (−13.97, −5.64).
+- **Drill:** PTH +0.10 mm (1.854→1.95, 0.90→1.00, 0.70→0.80); 10 mil vias drilled 0.25 mm (finished ≈ 0.20 mm, estimate); **U8 8 mil thermal vias upsized to 0.30 mm drill** (annular ring on the 0.559 mm pad ≈ 0.13 mm); **NPTH drilled 0.06–0.075 mm over** (0.991→1.05, 2.375→2.45, 2.489→2.55) — see Q-021.
+- **Mask:** unchanged except 2.83 mm clearances added on the three 2.49 mm NPTHs, small clearance growth at J2/J4, and the bottom U8 via openings grown 0.254→~0.30 mm to match the new drill (still encroached; pad covered).
+- **Silk:** top unchanged. Bottom: fab added UL mark (file E485470, ABIS-M, 94V-0), ET mark and date code at board (−25…−17, 43…48.6) mm, under the A3 antenna. No silk on any mask opening.
+- **Paste:** board outline drawn into both paste layers (reference only; don't cut a stencil from these files).
 
 ## Sources
 
