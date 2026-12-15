@@ -46,6 +46,7 @@ At scale, remote monitoring matters (we'd be operator of record and must shut do
 - G43 FCC test report references KDB 935210 D04 (Provider-Specific Consumer Booster) → confirmed provider-specific. QUATRA 4000c is Part 20; equipment class not yet confirmed on fccid.io (Q-017). QUATRA **4000i** is the Part 90/industrial variant — don't confuse.
 - Multi-carrier ≠ wideband: provider-specific boosters may cover multiple licensees named at certification ("licensee(s)"), with per-operator channelized boosting.
 - **Not supported:** B66 (only the B4 portion), B71 (n71), n41, n77.
+- **Cheaper than G41? (checked 15 Dec 2026):** no new provider-specific option found. Waveform: Cel-Fi is the only maker of single-carrier boosters. Cheaper paths: reseller/volume pricing (G41 $1,363 at 5Gstore vs $1,499.99 Waveform); used/open-box Cel-Fi GO X G32 (discontinued, G41 predecessor, single-carrier 100 dB). Cel-Fi GO RED (B12/B14 FirstNet, list ~$720) is discontinued. Budget "Verizon/AT&T" boosters (e.g. Phonetone, B12/13/17) are multi-licensee band boosters — check FCC ID; likely wideband consumer, same personal-use problem as the Fusion5s.
 - **Estimate (not sourced):** installed G43 incl. donor/indoor antennas, cable, pro install ≈ **$7k–$10k per site**. Get real quotes (Q-016).
 
 ## 6. Band fit for our devices
@@ -63,6 +64,8 @@ At scale, remote monitoring matters (we'd be operator of record and must shut do
 4. In parallel, evaluate gateway-based OTA as the booster-free path.
 
 ## Sources
+
+- Cheaper options (15 Dec 2026) — https://www.waveform.com/pages/verizon-signal-boosters ; https://www.waveform.com/products/used-scratch-and-dent-cel-fi-go-x-g32 ; https://nextivityinc.com/go-red/ ; https://www.onesdr.com/cheap-cell-phone-signal-boosters/
 
 - FCC ID RSNFUSION5S-X20 grant — https://fccid.io/RSNFUSION5S-X20
 - 47 CFR §20.21 — https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-20/section-20.21
